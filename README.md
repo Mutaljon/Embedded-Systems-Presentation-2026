@@ -4,15 +4,15 @@
 
 ## Havola
 
-Sayt manzili: **https://mutaljon.github.io/Embedded-Systems-Presentation/**
+Sayt manzili: **https://mutaljon.github.io/Embedded-Systems-Presentation-2026/**
 
-Repo: **https://github.com/Mutaljon/Embedded-Systems-Presentation**
+Repo: **https://github.com/Mutaljon/Embedded-Systems-Presentation-2026**
 
-GitHub Pages yoqilgandan keyin shu havola ishlaydi.
+Sayt `main`ga har `push`dan keyin avtomatik yangilanadi (GitHub Actions `docs/` papkasini yuklaydi).
 
 ## GitHubga yuklash
 
-1. Repo allaqachon bor: `Mutaljon/Embedded-Systems-Presentation`.
+1. Repo: `Mutaljon/Embedded-Systems-Presentation-2026` (public).
 2. Shu papkada (remote allaqachon qo‘shilgan):
 
    ```bash
